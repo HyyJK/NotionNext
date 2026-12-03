@@ -12,7 +12,7 @@ export default function ArticleLock({ validPassword }) {
       <div className='border-2 border-[#0284c7] rounded-sm shadow-[4px_4px_0px_0px_#0284c7] bg-[#ffffff] dark:bg-slate-800 p-8 max-w-sm w-full text-center'>
         <div className='text-3xl mb-4'>{'\u{1F512}'}</div>
         <p className='font-black text-sm text-[#0284c7] uppercase tracking-wider mb-6'>
-          Protected Post
+          同意保密，请输“1”。
         </p>
         <div className='flex gap-2'>
           <input
